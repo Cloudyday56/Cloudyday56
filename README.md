@@ -7,7 +7,7 @@ Currently studying software engineering and exploring the intersection of code a
 
 ---
 
-## 💡 About Me
+## About Me
 
 - I’m passionate about **fullstack development**
 - Curious about **financial SaaS**
@@ -15,7 +15,7 @@ Currently studying software engineering and exploring the intersection of code a
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 - **Languages:**  
 [![My Skills](https://skillicons.dev/icons?i=py,java,js,ts,html,css,react,cpp&perline=8&theme=dark)](https://skillicons.dev)
@@ -24,7 +24,12 @@ Currently studying software engineering and exploring the intersection of code a
 
 ---
 
-## 🚀 Favorite Project
+## Favorite Projects
+
+### [StockMounts](https://github.com/Cloudyday56/StockMounts)
+- A stock predictor app publicly available: [view](https://stockmounts.onrender.com)
+- Fullstack structure, dockerized application, machine learning models.
+> *Take a prediction look at the stock market using locally trained models.*
 
 ### [GM-platform](https://github.com/Cloudyday56/GM-platform)
 - A indie platformer game built in GameMaker
