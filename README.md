@@ -3,7 +3,7 @@
 🎓 **Student | Software Engineering Enthusiast**  
 Currently studying software engineering and exploring the intersection of code and creativity.
 
->[Checkout my website](https://cr-profile.me)
+>[Checkout my website](https://cloudyday56.github.io)
 
 ---
 
