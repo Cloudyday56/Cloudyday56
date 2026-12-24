@@ -38,13 +38,5 @@ Currently studying software engineering and exploring the intersection of code a
 
 ---
 
-## Class project
-
-### [Fashion Market](https://github.com/McGill-ECSE321-W26/ecse321-project-06)
-- A mock application designed to help a fashion store manager easily manage daily market operation.
-- Applied core class concepts, combining project management methods (like Kanban issue tracking) with standard tech infrastructure—including a database, full-stack architecture, and unit/integration testing
-
----
-
 <sub>✨ Would love to connect! </sub>
 
