@@ -26,6 +26,10 @@ Currently studying software engineering and exploring the intersection of code a
 
 ## Favorite Projects
 
+### [Coinxel](https://github.com/Cloudyday56/Coinxel)
+- A 3D voxel world for visualizing stock trading, on a price curve you can reshape.
+> *Learn stock trading dynamics in a fun voxel world.*
+
 ### [StockMounts](https://github.com/Cloudyday56/StockMounts)
 - A stock predictor app publicly available: [view](https://stockmounts.onrender.com)
 - Fullstack structure, dockerized application, machine learning models.
