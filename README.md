@@ -3,7 +3,7 @@
 **Student | Software Engineering Enthusiast**  
 Currently studying software engineering and exploring the intersection of code and creativity.
 
->[Checkout my website](https://cloudyday56.github.io)
+**[Checkout my website!](https://cloudyday56.github.io)**
 
 ---
 
@@ -24,7 +24,7 @@ Currently studying software engineering and exploring the intersection of code a
 > *Learn stock trading dynamics in a fun voxel world.*
 
 ### [StockMounts](https://github.com/Cloudyday56/StockMounts)
-- A stock predictor app publicly available: [view](https://stockmounts.onrender.com)
+- A stock predictor app publicly available [here](https://stockmounts.onrender.com)
 - Fullstack structure, dockerized application, machine learning models.
 > *Take a prediction look at the stock market using locally trained models.*
 
